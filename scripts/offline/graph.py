@@ -26,18 +26,18 @@ from offline.urdf import UrdfTree
 
 FG_LIB_PATH = str(
     Path(os.environ["OVERLAY_WS"])
-    / "install/coug_fg/lib"
+    / "install/beam_dio/lib"
     / f"python{sys.version_info.major}.{sys.version_info.minor}"
     / "site-packages"
 )
 sys.path.insert(0, FG_LIB_PATH)
 
-import coug_fg_py
+import beam_dio_py
 
 logger = logging.getLogger(__name__)
 
-SolverType: TypeAlias = coug_fg_py.SolverType
-KeyframeSource: TypeAlias = coug_fg_py.KeyframeSource
+SolverType: TypeAlias = beam_dio_py.SolverType
+KeyframeSource: TypeAlias = beam_dio_py.KeyframeSource
 
 SENSORS = ("imu", "gps", "depth", "mag", "ahrs", "dvl", "beams", "wrench")
 NUM_DVL_BEAMS = 4
@@ -70,20 +70,20 @@ class OfflineFactorGraph:
         namespace: str = "",
         urdf: UrdfTree | None = None,
     ) -> None:
-        self._core = coug_fg_py.FactorGraphPy(config_paths, namespace)
+        self._core = beam_dio_py.FactorGraphPy(config_paths, namespace)
         self._params = self._core.get_params()
         self._namespace = namespace
         self._urdf = urdf
 
-        self._solver_type = coug_fg_py.parse_solver_type(self._params["solver_type"])
+        self._solver_type = beam_dio_py.parse_solver_type(self._params["solver_type"])
         self._is_lm = self._solver_type == SolverType.LEVENBERG_MARQUARDT
         if self._is_lm and not self._params["publish_smoothed_path"]:
             raise RuntimeError(
                 "LevenbergMarquardt requires publish_smoothed_path to be set to true."
             )
 
-        self._keyframe_source = coug_fg_py.parse_keyframe_source(self._params["keyframe_source"])
-        self._backup_keyframe_source = coug_fg_py.parse_keyframe_source(
+        self._keyframe_source = beam_dio_py.parse_keyframe_source(self._params["keyframe_source"])
+        self._backup_keyframe_source = beam_dio_py.parse_keyframe_source(
             self._params["backup_keyframe_source"]
         )
 

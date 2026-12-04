@@ -65,7 +65,7 @@ def main() -> None:
     evo_flags = args.evo_flags.split()
     config_snapshot = _snapshot_config()
     cfg_paths = [
-        str(config_snapshot / "fleet" / "coug_fg_params.yaml"),
+        str(config_snapshot / "fleet" / "beam_dio_params.yaml"),
         str(config_snapshot / f"{args.namespace}_params.yaml"),
     ]
     override_path = config_snapshot / "override_params.yaml"

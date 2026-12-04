@@ -1,9 +1,9 @@
 # 🌊 CoUGARs Multi-Agent Factor Graph Odometry
 
-[![ROS 2 Build & Test](https://github.com/cougars-auv/coug_fg/actions/workflows/ros2_build_test.yaml/badge.svg)](https://github.com/cougars-auv/coug_fg/actions/workflows/ros2_build_test.yaml)
-[![Docker Build](https://github.com/cougars-auv/coug_fg/actions/workflows/docker_build.yaml/badge.svg)](https://github.com/cougars-auv/coug_fg/actions/workflows/docker_build.yaml)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/cougars-auv/coug_fg/main.svg)](https://results.pre-commit.ci/latest/github/cougars-auv/coug_fg/main)
-[![codecov](https://codecov.io/gh/cougars-auv/coug_fg/graph/badge.svg?token=OFBQI4IOT1)](https://codecov.io/gh/cougars-auv/coug_fg)
+[![ROS 2 Build & Test](https://github.com/cougars-auv/beam_dio/actions/workflows/ros2_build_test.yaml/badge.svg)](https://github.com/cougars-auv/beam_dio/actions/workflows/ros2_build_test.yaml)
+[![Docker Build](https://github.com/cougars-auv/beam_dio/actions/workflows/docker_build.yaml/badge.svg)](https://github.com/cougars-auv/beam_dio/actions/workflows/docker_build.yaml)
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/cougars-auv/beam_dio/main.svg)](https://results.pre-commit.ci/latest/github/cougars-auv/beam_dio/main)
+[![codecov](https://codecov.io/gh/cougars-auv/beam_dio/graph/badge.svg?token=OFBQI4IOT1)](https://codecov.io/gh/cougars-auv/beam_dio)
 
 ## Contributing
 
